@@ -37,6 +37,8 @@ A következő két kódrészlet az AsyncWebserver1.ino mintából stármazikés 
 
 	});
 
+**Kódunkban szükséges változtatások:**
+[Mintakódban itt található](https://github.com/SanyiSay/ESP8266/blob/master/AsyncWebserver/AsyncWebserver1.ino#L49-L67)
 
 Ha chrome ban használjuk a Ctrl+Shift+i  billentyű kombinációt akkor a megnyíló fejlesztői ablakban láthatjuk hol volt a hiba.
 
