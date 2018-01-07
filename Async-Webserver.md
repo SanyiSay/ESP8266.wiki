@@ -3,9 +3,9 @@
 
 tartalma:
 
-- [Offline HTML oldalak tesztelése](https://github.com/SanyiSay/ESP8266/tree/master/AsyncWebserver#htm-f%C3%A1jlok-tesztel%C3%A9se)  
+- [Offline HTML oldalak tesztelése](https://github.com/SanyiSay/ESP8266/wiki/Async-Webserver#offline-htm-f%C3%A1jlok-tesztel%C3%A9se)  
 
-- [ESP AsyncFSBrowser ](https://github.com/SanyiSay/ESP8266/blob/master/AsyncWebserver/README.md#esp-asyncfsbrowser)  (egy könnyed html alapú fájlkezelő amivel az esp fájlrendszerét elérjük böngészőn keresztül)
+- [ESP AsyncFSBrowser ](https://github.com/SanyiSay/ESP8266/wiki/Async-Webserver#esp-asyncfsbrowser)  (egy könnyed html alapú fájlkezelő amivel az esp fájlrendszerét elérjük böngészőn keresztül)
 
 - [ESP fájlrendszeréből hogy éri el a webszerverünk a feltöltött oldalakat) ](https://github.com/SanyiSay/ESP8266/blob/master/AsyncWebserver/README.md#esp-asyncfsbrowser)
 
@@ -82,7 +82,7 @@ Fájl fel, letöltés, szerkesztés, létrehozás az esp SPIFFS fájlrendszeréb
 
 Ami talán ehhez a részhez tartozik:
 
-**ESP SPIFFS fájlrendszerén tárolt html fájlokat is használja a webszerverünk**
+# ESP SPIFFS fájlrendszerén tárolt html fájlokat is használja a webszerverünk
 
 Webszerveren beállítjuk, hogy keressen az esp fájlrendszerén is oldalakat így elég csak ide feltenni a html (és egyéb js, css, stb) fájljainkat és már használhatjuk is. 
 
