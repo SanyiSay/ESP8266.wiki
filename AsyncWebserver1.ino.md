@@ -88,7 +88,8 @@ Fájl fel, letöltés, szerkesztés, létrehozás az esp SPIFFS fájlrendszeréb
 
 Webszerveren beállítjuk, hogy keressen az esp fájlrendszerén is oldalakat így elég csak ide feltenni a html (és egyéb js, css, stb) fájljainkat és már használhatjuk is. 
 
-    server.serveStatic("/", SPIFFS, "/").setDefaultFile("index.html");
+**Kódunkban szükséges változtatások:**
+[Ezt a pár sort kell beilleszteni használatához.](https://github.com/SanyiSay/ESP8266/blob/master/AsyncWebserver/AsyncWebserver1.ino#L71-L75)
 
 Ezt ezzel a sorral tehetjük meg. Itt még azt állítjuk be hogy ha az esp ip címét írjuk csak a böngészőbe akkor melyik fájl legyen az amit alapértelmezetten használ. (setDefaultFile("index.html"))
 
