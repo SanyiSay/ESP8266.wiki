@@ -83,7 +83,6 @@ Sokat nem lehet róla írni az oldal magáért beszél.
 Fájl fel, letöltés, szerkesztés, létrehozás az esp SPIFFS fájlrendszerébe.
 
 
-Ami talán ehhez a részhez tartozik:
 
 # ESP SPIFFS fájlrendszerén tárolt html fájlokat is használja a webszerverünk
 
