@@ -3,7 +3,7 @@
 
 tartalma:
 
-- [Offline HTML oldalak tesztelése](https://github.com/SanyiSay/ESP8266/wiki/Async-Webserver#offline-htm-f%C3%A1jlok-tesztel%C3%A9se)  
+- [Offline HTML oldalak tesztelése](https://github.com/SanyiSay/ESP8266/wiki/AsyncWebserver1.ino#offline-htm-f%C3%A1jlok-tesztel%C3%A9se)  
 
 - [ESP AsyncFSBrowser ](https://github.com/SanyiSay/ESP8266/wiki/AsyncWebserver1.ino#esp-asyncfsbrowser)  (egy könnyed html alapú fájlkezelő amivel az esp fájlrendszerét elérjük böngészőn keresztül)
 
