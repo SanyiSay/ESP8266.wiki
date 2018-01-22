@@ -5,11 +5,11 @@ tartalma:
 
 - [Offline HTML oldalak tesztelése](https://github.com/SanyiSay/ESP8266/wiki/Async-Webserver#offline-htm-f%C3%A1jlok-tesztel%C3%A9se)  
 
-- [ESP AsyncFSBrowser ](https://github.com/SanyiSay/ESP8266/wiki/Async-Webserver#esp-asyncfsbrowser)  (egy könnyed html alapú fájlkezelő amivel az esp fájlrendszerét elérjük böngészőn keresztül)
+- [ESP AsyncFSBrowser ](https://github.com/SanyiSay/ESP8266/wiki/AsyncWebserver1.ino#esp-asyncfsbrowser)  (egy könnyed html alapú fájlkezelő amivel az esp fájlrendszerét elérjük böngészőn keresztül)
 
-- [ESP fájlrendszeréből hogy éri el a webszerverünk a feltöltött oldalakat) ](https://github.com/SanyiSay/ESP8266/wiki/Async-Webserver#esp-spiffs-f%C3%A1jlrendszer%C3%A9n-t%C3%A1rolt-html-f%C3%A1jlokat-is-haszn%C3%A1lja-a-webszerver%C3%BCnk)
+- [ESP fájlrendszeréből hogy éri el a webszerverünk a feltöltött oldalakat) ](https://github.com/SanyiSay/ESP8266/wiki/AsyncWebserver1.ino#esp-spiffs-f%C3%A1jlrendszer%C3%A9n-t%C3%A1rolt-html-f%C3%A1jlokat-is-haszn%C3%A1lja-a-webszerver%C3%BCnk)
 
-- [HTML oldalról OTA frissítés](https://github.com/SanyiSay/ESP8266/wiki/Async-Webserver#ota-k%C3%B3dfelt%C3%B6lt%C3%A9s-html-oldalr%C3%B3l)  
+- [HTML oldalról OTA frissítés](https://github.com/SanyiSay/ESP8266/wiki/AsyncWebserver1.ino#ota-k%C3%B3dfelt%C3%B6lt%C3%A9s-html-oldalr%C3%B3l)  
 
 
 
@@ -113,3 +113,15 @@ Arduino OTA-hoz hasonlóan wifin keresztül tölti fel a kódot az esp-re csak i
 /update oldalon érjük el
 
 ![1](https://github.com/SanyiSay/ESP8266/blob/master/DOC/update.JPG?raw=true)
+
+
+
+
+
+
+
+
+
+
+
+
